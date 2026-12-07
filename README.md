@@ -2,6 +2,6 @@
 
 
 
- ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝜗ৎᅠ [more info](https://t.me/painfulguilt/) ­­⋮­­ [strawpage](https://millennyanya.straw.page/)
+ ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝜗ৎ [more info](https://t.me/painfulguilt/) ­­⋮­­ [strawpage](https://millennyanya.straw.page/)
 ⠀ 
   <img src="https://komarev.com/ghpvc/?username=gentlenotes&color=877b9c&label=♡゙++" />
