@@ -5,4 +5,4 @@
  ㅤㅤㅤㅤㅤ𝜗ৎ [more info](https://t.me/abyssmare/) ­­⋮­­ [strawpage](https://millennyanya.straw.page/)
 ⠀ 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=gentlenotes&color=9294a1&label=♡゙++" />
+  <img src="https://komarev.com/ghpvc/?username=gentlenotes&color=BB6688&label=♡゙++" />
